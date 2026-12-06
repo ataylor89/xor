@@ -1,0 +1,75 @@
+vim tutorial
+============
+
+Chapter 1. Introduction
+-----------------------
+
+vim is a text editor that comes pre-installed with macOS.
+
+vim uses keyboard sequences, instead of mouse/trackpad motions, to know the user's intentions.
+
+For this reason, a lot of people say that vim is based on the keyboard.
+
+Chapter 2. Opening vim
+-------------------------
+
+The most common way to open vim is on the command-line.
+
+If you're using macOS, you can follow these steps:
+
+1. Launch Terminal (Finder->Application->Utilities->Terminal)
+2. Type the command "vim" in Terminal, and press the return key
+3. You should see the message "VIM - Vi IMproved by Bram Moolenaar et al" appear on the screen
+
+If you want to open a specific file in vim, then you can follow these steps.
+
+(Assume, for this example, that the file is ~/Code/helloworld/HelloWorld.java.)
+
+1. Launch Terminal
+2. Type the command "cd ~/Code/helloworld" in Terminal to navigate to the right directory
+3. Type the command "vim HelloWorld.java" to open the Java source file in vim
+4. You should see the contents of the file appear on the screen
+
+Chapter 3. Modes
+----------------
+
+vim has seven basic modes:
+
+1. Normal mode
+2. Insert mode
+3. Command-line mode
+4. Visual mode
+5. Select mode
+6. Ex mode
+7. Terminal-Job mode
+
+Chapter 4. Switching between modes
+----------------------------------
+
+When you open vim, it starts out in normal mode.
+
+You can think of normal mode as the hub.
+
+In graph theory, a hub-and-spoke graph is defined in this way:
+
+1. It has one hub vertex and many spoke vertices
+2. The hub is connected to every spoke
+3. To get from one spoke to another, you have to go through the hub
+
+By analogy, normal mode is the hub, and the other modes are the spokes.
+
+We typically have to go through normal mode, to get to the other modes.
+
+I'll detail the instructions for doing so, below:
+
+1. You can usually get to normal mode by typing the escape key or the key sequence ctrl+c
+    a. If you're already in normal mode, then this is not necessary
+2. You can get to insert mode, from normal mode, by typing the key "a" or "i"
+3. You can get to command-line mode, from normal mode, by typing the ":" character (shift+;)
+4. You can get to visual mode, from normal mode, by typing the key "v"
+
+Select mode, Ex mode, and Terminal-Job mode are more complicated.
+
+I'll let you consult the help pages for that :)
+
+The key idea is that vim modes follow a hub-and-spoke pattern, and normal mode is the hub.
