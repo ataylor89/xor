@@ -1,0 +1,63 @@
+Example usage
+=============
+
+Xor.java
+--------
+
+Example:
+
+    # cd to the src directory
+    % cd ~/Github/xor/src
+
+    # Compile the Java source code into bytecode
+    % javac Xor.java ../lib/argparse/*.java
+
+    # Set the classpath
+    % export CLASSPATH=.:../lib
+
+    # Encrypt a message using the XOR algorithm; use a key of "thursday.11.26.2026"
+    % java Xor "hello world today is thursday" -k "thursday.11.26.2026" -e -b64
+    HA0ZHhxEFhZcXVUORllKU0kSXwdIARoGFhIdT0g=
+
+    # Encrypt a message using XOR; use the same key; write to cipher.txt
+    % java Xor "hello world today is thursday" -k "thursday.11.26.2026" -e -b64 -of cipher.txt
+
+    # Inspect cipher.txt
+    % cat cipher.txt
+    HA0ZHhxEFhZcXVUORllKU0kSXwdIARoGFhIdT0g=
+
+    # Decrypt cipher.txt
+    % java Xor -if cipher.txt -k "thursday.11.26.2026" -d -b64
+    hello world today is thursday
+
+xor.py
+------
+
+Example:
+
+    # cd to the src directory
+    % cd ~/Github/xor/src
+
+    # Encrypt a message using the XOR algorithm, with a key of "thursday.11.26.2026"
+    % python xor.py "hello world today is thursay" -k "thursday.11.26.2026" -e -b64
+    HA0ZHhxEFhZcXVUORllKU0kSXwdIARoGFhIdT0g=
+
+    # Encrypt a message using XOR, with the same key, and write to cipher.txt
+    % python xor.py "hello world today is thursay" -k "thursday.11.26.2026" -e -b64 -of cipher.txt
+
+    # Inspect cipher.txt
+    % cat cipher.txt
+    HA0ZHhxEFhZcXVUORllKU0kSXwdIARoGFhIdT0g=
+
+    # Decrypt cipher.txt
+    % python xor.py -if cipher.txt -k "thursday.11.26.2026" -d -b64
+    hello world today is thursay
+
+Notes
+-----
+* The ^ symbol is often used to denote the Xor operation
+* Xor has an identity of 0, so a^0 = a
+* Xor has the self-inverse property, so a^a = 0
+* Xor has the associative property, so (a^b)^b = a^(b^b) = a^0 = a
+* Xor cryptography is based on the fact that (m^k)^k = m
+*   where m is a character in our message and k is a character in our key
