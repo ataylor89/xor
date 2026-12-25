@@ -1,10 +1,12 @@
-# Glossary of terms
+# Computer science vocabulary
 
 ## Introduction
 
-I thought it would help to compile a glossary of terms.
+I wanted to define some important words in computer science.
 
-## Glossary
+I plan to update this document, and add to it, over time.
+
+## Computer science vocabulary
 
 | Term | Definition | Examples |
 | ---- | ---------- | -------- |
@@ -16,23 +18,26 @@ I thought it would help to compile a glossary of terms.
 | Cryptography | Cryptography is the study of encryption and decryption. Etymology: from Ancient Greek kruptos (hidden or secret) and graphe (writing). | AddSubtract, ROT13, ROT88, XOR, RSA |
 | Data structure | (1) A data structure is a strategy for storing data (2) A data structure is a way to store and organize data in order to facilitate access and modifications (source: Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein) | Arrays, lists (Python's built-in list type), linked lists, stacks, queues, maps, hash maps (java.util.HashMap), tree maps (java.util.TreeMap, which is based on a red-black tree), dictionaries (Python's built-in dict type), binary search trees, red-black trees, graphs |
 | Decode | To convert code into human-readable data | ASCII, Unicode, Base64 |
+| Design pattern | A design pattern is a reusable solution | Builder, Decorator, Dependency injection, Factory class/method, Language binding, Model-view-controller (MVC), Model-view-template (MVT), Publish-subscribe (pub/sub), Repository, Singleton, Wrapper class/method |
 | Encode | To convert human-readable data into code | ASCII, Unicode, Base64 |
 | Hash function | (1) A hash function is an algorithm that accepts an input of any size and produces a fixed-size output (2) A hash function is an algorithm that accepts a variable-size input and produces a fixed-size output | MD5, SHA-256 |
 | Input validation | Input validation is the process of making sure that an input meets the requirements ||
 | Keyword | A keyword is a reserved word (e.g. int, char, public, private, class, interface, extends, implements, static, void, etc). There are many definitions of "keyword", but I like this definition, because it's simple, easy to remember, and intuitive. The [Perl documentation](https://learn.perl.org/docs/keywords.html) appears to support this definition. | int, char, public, private, class, interface, extends, implements, static, void, [Java keywords](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/_keywords.html), [Python keywords](https://docs.python.org/3/reference/lexical_analysis.html#keywords), [Perl keywords](https://learn.perl.org/docs/keywords.html), [Ruby keywords](https://docs.ruby-lang.org/en/master/syntax/keywords_rdoc.html) |
 | Machine | A machine is something that does work for us | Computer, cell phone, TV, laundry machine, drying machine, dishwasher, lever, pulley, wheel, wheel and axle, wheelbarrow, shopping cart, bicycle, robot |
-| Model | (1) An algorithm, a procedure, a system, a list of instructions (2) An algorithm that is used for prediction or explanation (3) A small-scale representation of something that is large (4) A concrete example of something abstract | A model for predicting the weather |
+| Model | (1) An algorithm (2) A data structure (3) A small-scale representation of something that is large (4) A concrete example of something abstract | A model for predicting the weather, a large language model (LLM), the model-view-controller pattern, the model-view-template pattern, a model of St. Peter's Basilica |
 | Option | An option is a command-line argument that is prefixed by a single hyphen (-) or a double hyphen (--). A single hyphen denotes a short name (e.g. -v) and a double hyphen denotes a long name (e.g. --verbose). Options are distinguished from positional arguments, which are not prefixed by a hyphen. | In the commands, `python -c "print('hello world')"` and `python -m json data.json`, the options are -c and -m, and they both accept an argument. |
 | Packet | A packet is a data structure that has a head and a body (also called a header and a payload) and is used in network programming. The header often includes the packet size, which makes it easier to read the packet. | IP packet, UDP datagram, TCP segment, HTTP message, DNS packet, ICMP packet |
 | Parser | A parser is a tool that processes an input and produces a parse tree or a parse result, which makes the input easier to work with and understand. Etymology: from Latin pars, partis (part or parts). | Command-line argument parser, HTTP parser, HTML parser, XML parser, JSON parser, YAML parser, CSV parser, SQL parser, compilers and interpeters, lexical parser, syntax parser, natural language parser |
 | Pipeline | A pipeline is a sequence of steps. It has a start and a finish. It has connotations of building and deploying. | Build pipeline, deploy pipeline, CI/CD pipeline |
 | Plaintext | An unencrypted message; unencrypted information ||
 | Pointer | A pointer is a variable that holds a memory address | C pointers, C++ pointers |
-| Protocol | A protocol is a set of rules that allows a client and a server to communicate | IP, TCP, UDP, HTTP, HTTPS, FTP, SFTP, SOAP, SMTP, IMAP |
+| Protocol | A protocol is a set of rules that allows a client and a server to communicate | IP, TCP, UDP, HTTP, FTP, SOAP, SMTP, IMAP |
 | Reference | A reference is a variable that holds the memory address of an object. It is the same thing as a C/C++ pointer, except that it has less features. | There are two main types of variables in the Java programming language: references and primitives. (Source: Java Language Specification [Ch 4](https://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html)). In Python, every variable is a reference to an object in memory. (Source: Python Language Reference [Ch 3](https://docs.python.org/3/reference/datamodel.html#objects-values-and-types) and [Ch 4](https://docs.python.org/3/reference/executionmodel.html#binding-of-names)) |
 | Rule | A rule is an if statement | `if is_leap_year: print('366 days in the year')` |
 | Rule (abs.) | An absolute rule is a rule that has no exceptions | `if True: print('hello world')` |
 | Syntax | (1) Syntax is the rules for arranging symbols in a computer program (2) Syntax is the rules or grammar of a programming language | [Python syntax](https://docs.python.org/3/reference/index.html), [Perl syntax](https://perldoc.perl.org/perlsyn), [Ruby syntax](https://docs.ruby-lang.org/en/master/syntax_rdoc.html) |
 | System | (1) An algorithm, a procedure, a list of instructions (2) A set of parts that work together and form a whole | Operating system, computer system, system of linear equations, digestive system, respiratory system, systematic thinking |
-| Threshold | A threshold is a boundary value that triggers an action when crossed. (Source: [IBM website](https://www.ibm.com/docs/en/mhmpmh-and-p-u/cd?topic=interface-score-settings)) | Sometimes, a server alerts the admins, over email, when the number of concurrent users exceeds a threshold. |
+| Threshold | A threshold is a boundary value that triggers an action when crossed. (Source: [IBM website](https://www.ibm.com/docs/en/mhmpmh-and-p-u/cd?topic=interface-score-settings)) | Sometimes, a server alerts the admins, over email, when the number of concurrent users exceeds a threshold |
+| Use case | A use case is an example or an application | I sometimes create a usage.txt file that has use cases for my software |
 | Variable | (1) A variable is a name-value pair. A variable has a name and a value. Sometimes, we say a variable has a name, a value, and a type. (2) A variable is a container that holds a value. (3) A variable is a symbol that stands for an unknown value. | Local variables, parameters, global variables, instance variables, class variables, pointers, references |
+| Wrapper class | A wrapper class is a class that gives additional functionality to the class or type that it wraps around | argparse.Options is a wrapper class, because it gives additional functionality to a Map. argparse.PositionalArgs is a wrapper class, because it gives additional functionality to a List. java.lang.Integer is a wrapper class, because it gives additional functionality to an int. Same with java.lang.Byte, java.lang.Character, and java.lang.Double. |
