@@ -1,6 +1,6 @@
 package argparse;
 
-public class Option {
+public class Option extends Argument {
 
     public static class Builder {
 
@@ -11,6 +11,8 @@ public class Option {
         private Class type;
         private Class subType;
         private String description;
+        private boolean required;
+        private String value;
 
         private Builder() {
             this.type = String.class;
@@ -52,6 +54,16 @@ public class Option {
             return this;
         }
 
+        public Builder required(boolean required) {
+            this.required = required;
+            return this;
+        }
+
+        public Builder value(String value) {
+            this.value = value;
+            return this;
+        }
+
         public Option build() {
             return new Option(this);
         }
@@ -67,39 +79,31 @@ public class Option {
     private String delimiter;
     private Class type;
     private Class subType;
-    private String description;
-    private String value;
 
     private Option(Builder builder) {
         this.shortName = builder.shortName;
         this.longName = builder.longName;
+        this.name = builder.longName;
         this.hasArg = builder.hasArg;
         this.delimiter = builder.delimiter;
         this.type = builder.type;
         this.subType = builder.subType;
         this.description = builder.description;
+        this.required = required;
+        this.value = builder.value;
     }
 
-    public Option(String shortName, String longName, boolean hasArg, String delimiter, Class type, Class subType, String description) {
+    public Option(String shortName, String longName, boolean hasArg, String delimiter, Class type, Class subType, String description, boolean required, String value) {
         this.shortName = shortName;
         this.longName = longName;
+        this.name = longName;
         this.hasArg = hasArg;
         this.delimiter = delimiter;
         this.type = type;
         this.subType = subType;
         this.description = description;
-    }
-
-    public Option(String shortName, String longName, boolean hasArg, String delimiter, Class type, String description) {
-        this(shortName, longName, hasArg, delimiter, type, String.class, description);
-    }
-
-    public Option(String shortName, String longName, boolean hasArg, Class type, String description) {
-        this(shortName, longName, hasArg, null, type, null, description);
-    }
-
-    public Option(String shortName, String longName, boolean hasArg, String description) {
-        this(shortName, longName, hasArg, null, String.class, null, description);
+        this.required = required;
+        this.value = value;
     }
 
     public void setShortName(String shortName) {
@@ -148,21 +152,5 @@ public class Option {
 
     public Class getSubType() {
         return subType;
-    }
-
-    public void setDescription(String description) {
-        this.description = description;
-    }
-
-    public String getDescription() {
-        return description;
-    }
-
-    public void setValue(String value) {
-        this.value = value;
-    }
-
-    public String getValue() {
-        return value;
     }
 }
